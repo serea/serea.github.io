@@ -18,6 +18,7 @@ Before this, I was a Security Algorithm Engineer at JD Cloud. I got my Ph.D. in 
 
 ## What's New
 
+* 2026: Published my year-in-review: [“2026 in Review”]({{ base_path }}/posts/2026/12/2026-in-review/).
 * 2026: Third Prize in the Science and Technology Progress category of the CCF Science and Technology Achievement Awards, for “Research and Application of Key Technologies for Web Application Protection Based on Intelligent Semantic Analysis.”
 * 2026: 1st Place in AI Agent Malicious Operation Behavior Detection at the AI Technology-Empowered Cybersecurity Application Testing Event.
 * 2026: Second Prize in the China Cybersecurity Innovation and Entrepreneurship Competition, for the Chaitin ShouYuan AI Security Protection Solution.
@@ -90,6 +91,7 @@ Hi，我是苏莉娅 — 目前在长亭科技担任AI安全研发专家，主�
 
 ## 最新动态
 
+* 2026年：发布年度总结：[《2026年总结》]({{ base_path }}/posts/2026/12/2026-in-review/)。
 * 2026年：CCF科技成果奖科技进步三等奖：基于智能语义分析的Web应用防护关键技术研究及应用。
 * 2026年：人工智能技术赋能网络安全应用测试活动：AI智能体恶意操作行为检测第一名。
 * 2026年：中国网络安全创新创业大赛：长亭守元人工智能安全防护解决方案二等奖。
